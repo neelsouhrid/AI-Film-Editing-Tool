@@ -1,0 +1,13 @@
+gradio>=4.0.0
+moviepy==1.0.3
+ffmpeg-python
+pydub
+librosa
+soundfile
+openai-whisper
+ultralytics
+torch
+torchvision
+opencv-python-headless
+numpy
+tqdm
